@@ -28,7 +28,7 @@ Inicia el entorno de desarrollo
 npm run dev
 ```
 
-# Estructura principal (resumen)
+# Estructura principal
 - app/
   - dashboard/page.tsx — Dashboard con métricas y gráficas
   - empleados/page.tsx — Listado y CRUD de empleados
@@ -50,6 +50,12 @@ npm run dev
 # Backup / Restauración
 - Desde UI (Configuración) puedes exportar un respaldo en JSON + archivos embebidos.
 - Para restaurar, usa la opción de import en la misma página; el proceso está implementado en lib/db.ts.
+
+# Credenciales
+
+```bash
+admin:password123
+```
 
 
 
