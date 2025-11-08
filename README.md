@@ -1,10 +1,21 @@
-# Eon RH — Sistema de RRHH con Almacenamiento Local (Next.js + TypeScript)
+<div align="center">
+  <a href="https://nextjs.org">
+    <picture>
+        <img width="200" height="200" alt="EonRH" src="https://github.com/user-attachments/assets/ac7963d3-be3c-4674-8a11-8aff4ca0b4f3" />
+    </picture>
+  </a>
+  <h1>Eon RH — Sistema RRHH con Almacenamiento Local</h1>
 
-Descripción
+<a href="https://deepwiki.com/kemuriz/eon-rh"><img alt="DeepWiki logo" src="https://deepwiki.com/badge.svg"></a>
+
+</div>
+
+## Descripción
+
 - Aplicación cliente para gestión básica de recursos humanos: empleados, catálogos, reportes y backups.
 - Interfaz construida con Next.js (App Router), React + TypeScript y Tailwind CSS. Usa IndexedDB para almacenamiento local y Recharts para gráficas.
 
-Tecnologías
+## Tecnologías
 - Next.js (app router) + React + TypeScript
 - Tailwind CSS
 - Recharts (gráficas)
@@ -56,6 +67,4 @@ npm run dev
 ```bash
 admin:password123
 ```
-
-
 
